@@ -1,0 +1,53 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="hu.omegacode.meetingnotes"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:3:5-66
+11-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:3:22-64
+12
+13    <application
+13-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:4:5-16:19
+14        android:allowBackup="false"
+14-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:5:9-36
+15        android:debuggable="true"
+16        android:extractNativeLibs="false"
+17        android:icon="@drawable/ic_meetingnotes"
+17-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:8:9-49
+18        android:label="GDE MeetingNotes"
+18-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:7:9-41
+19        android:testOnly="true"
+20        android:theme="@android:style/Theme.Material.Light.NoActionBar"
+20-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:9:9-72
+21        android:usesCleartextTraffic="true" >
+21-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:6:9-44
+22        <activity
+22-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:10:9-15:20
+23            android:name="hu.omegacode.meetingnotes.MainActivity"
+23-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:10:19-47
+24            android:configChanges="orientation|screenSize|smallestScreenSize|keyboardHidden"
+24-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:10:72-152
+25            android:exported="true"
+25-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:10:48-71
+26            android:windowSoftInputMode="adjustResize" >
+26-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:10:153-195
+27            <intent-filter>
+27-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:11:13-14:29
+28                <action android:name="android.intent.action.MAIN" />
+28-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:12:17-68
+28-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:12:25-66
+29
+30                <category android:name="android.intent.category.LAUNCHER" />
+30-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:13:17-76
+30-->C:\Users\kissu\Downloads\industrial revolution\Uni\26-27 1\web-mobilalk\projekt\M04\app\src\main\AndroidManifest.xml:13:27-74
+31            </intent-filter>
+32        </activity>
+33    </application>
+34
+35</manifest>
